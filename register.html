@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rampage Codfest 2025 - Registration</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Teko:wght@700&family=Russo+One&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-cod-black text-cod-white font-russo">
+
+    <!-- Background decorative elements -->
+    <div class="absolute top-0 left-0 w-full h-full bg-grid-pattern opacity-10 z-0"></div>
+
+    <!-- Main Content -->
+    <div class="relative min-h-screen flex items-center justify-center p-4 z-10">
+        <div class="w-full max-w-4xl mx-auto">
+            <div id="form-container" class="bg-black bg-opacity-50 backdrop-blur-sm border border-cod-primary/20 p-8 rounded-lg shadow-lg shadow-cod-primary/10">
+                <div class="text-center mb-8">
+                    <a href="index.html">
+                         <img src="https://placehold.co/150x50/000000/d1ff00?text=RAMPAGE" alt="Rampage Codfest Logo" class="h-12 w-auto mx-auto mb-4">
+                         <!-- Replace src with "assets/logo.webp" -->
+                    </a>
+                    <h1 class="font-teko text-5xl text-cod-primary tracking-widest">TEAM REGISTRATION</h1>
+                    <p class="text-cod-grey">Assemble your squad and enter the battlefield.</p>
+                </div>
+                
+                <form id="registration-form" class="space-y-6">
+                    <!-- Team & Captain Info -->
+                    <fieldset class="border border-cod-grey/20 p-4 rounded-md">
+                        <legend class="px-2 font-teko text-2xl text-cod-primary">Team Details</legend>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <input type="text" name="teamName" placeholder="Team Name" class="form-input" required>
+                            <input type="text" name="captainName" placeholder="Team Captain's Name" class="form-input" required>
+                            <input type="email" name="captainEmail" placeholder="Captain's Email" class="form-input" required>
+                            <input type="text" name="captainStudentId" placeholder="Captain's Student No." class="form-input" required>
+                        </div>
+                    </fieldset>
+
+                    <!-- Team Members -->
+                     <fieldset class="border border-cod-grey/20 p-4 rounded-md">
+                        <legend class="px-2 font-teko text-2xl text-cod-primary">Squad Members (5 Players)</legend>
+                        <div id="team-members-container" class="space-y-4">
+                            <!-- Member fields will be injected here by JS -->
+                        </div>
+                    </fieldset>
+
+                    <button type="submit" id="submit-btn" class="w-full mt-8 py-3 bg-cod-primary text-cod-black font-teko text-2xl tracking-widest rounded-md hover:bg-white transition-colors duration-300">
+                        SUBMIT REGISTRATION
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Firebase SDKs -->
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-firestore-compat.js"></script>
+
+    <!-- Registration JS -->
+    <script src="js/register.js"></script>
+</body>
+</html>

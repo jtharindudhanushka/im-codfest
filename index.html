@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rampage - IM CODFEST</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Staatliches&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Canvas for the interactive grid background -->
+    <canvas id="grid-canvas"></canvas>
+
+    <div class="container" id="container">
+        <!-- Background Scrolling Text -->
+        <div class="background-text-container">
+            <div class="background-text">
+                <span>IM CODFEST&nbsp;</span>
+                <span>IM CODFEST&nbsp;</span>
+            </div>
+        </div>
+
+        <!-- Left Aligned Content -->
+        <div class="content-wrapper" id="content">
+            <div class="top-text-box">
+                <div class="small-text-top">Intra Departmental CoD Tournament</div>
+            </div>
+            <h1 class="main-title">RAMPAGE</h1>
+            <p class="subtitle">BY DEPARTMENT OF INDUSTRIAL MANAGEMENT <br> FACULTY OF SCIENCE, UNIVERSITY OF KELANIYA</p>
+            <button class="register-button">Register Now</button>
+        </div>
+
+        <!-- Character and Glow Effects Container -->
+        <div class="character-area">
+            <div class="glow-splatter"></div>
+            <img src="assets/hero.png" alt="Hero Character" class="character" id="character" onerror="this.style.display='none'; document.getElementById('character-fallback').style.display='flex';">
+            <div id="character-fallback" class="character-fallback" style="display: none;">Character Image Not Found</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
